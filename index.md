@@ -46,8 +46,6 @@ Este proyecto está destinado a pruebas personales y experimentales. No está di
 
 ## 8. Contacto de privacidad
 
-**Antes de publicar, sustituye este correo de ejemplo por uno real que controles:**
-
 [l.cedano@proton.me](mailto:l.cedano@proton.me)
 
 ## 9. Cambios en esta política
