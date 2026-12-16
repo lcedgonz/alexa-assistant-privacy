@@ -1,0 +1,9 @@
+---
+---
+@import "{{ site.theme }}";
+
+.page-header { background-image: linear-gradient(125deg, #162a56, #155e75); }
+.main-content { max-width: 850px; font-size: 1.04rem; line-height: 1.8; }
+.main-content h2 { color: #174967; padding-top: 0.5rem; border-bottom: 1px solid #e6edf3; padding-bottom: .5rem; }
+.main-content blockquote { background: #f2f7fb; border-left: 4px solid #246a87; padding: .85rem 1.2rem; border-radius: .35rem; }
+.main-content a { text-underline-offset: 3px; }
